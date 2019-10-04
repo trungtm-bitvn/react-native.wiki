@@ -19,5 +19,11 @@
    + In react-native app, using VSCode find all 'ngrok' url and replace with new ngrok link above
    + add Authorization foreach request 
 > requestHeaders.set('Authorization', 'Basic Yml0dm46Yml0dm4='); 
-
+- Put this code to index file for generate push notification
+```
+function push_noti() {
+        $this->load->library('Push_notification_library');
+        $this->push_notification_library->sendNotifytoUsers('TEST NOTI '.time(), 'Hello World!', 'chat', '1,2');
+    }
+```
 
