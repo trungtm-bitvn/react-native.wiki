@@ -6,6 +6,7 @@
 
 
 ### Setup
+- Database structure: https://www.dropbox.com/s/phcyull9q2m0lxo/yaieiroha.sql?dl=0
 - Unzip third-party library source code to root of yaneiroha-web source code
 - Ngrok 
    + Install ngrok with using tip from https://ngrok.com/download then we will get a **link ** like this 
