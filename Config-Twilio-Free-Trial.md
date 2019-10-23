@@ -1,3 +1,2 @@
-
-Twilio phone number: +12063124626
-PHP: https://www.twilio.com/docs/sms/quickstart/php
+- Twilio phone number: +12063124626
+- PHP Full guide: https://www.twilio.com/docs/sms/quickstart/php
